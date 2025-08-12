@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:layout_width="@dimen/_90sdp"
+        android:layout_height="@dimen/_90sdp"
+        android:layout_margin="@dimen/_10sdp"
+        android:src="@drawable/profile"/>
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_10sdp">
+        <TextView
+            android:textSize="@dimen/_13sdp"
+            android:textColor="@color/black"
+            android:gravity="center_horizontal"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name : "
+            android:layout_weight="0.5"/>
+        <TextView
+            android:textSize="@dimen/_13sdp"
+            android:textColor="@color/black"
+            android:gravity="center_horizontal"
+            android:id="@+id/txtquote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tony George"
+            android:layout_weight="0.5"/>
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_10sdp">
+        <TextView
+            android:textSize="@dimen/_13sdp"
+            android:textColor="@color/black"
+            android:gravity="center_horizontal"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mobile : "
+            android:layout_weight="0.5"/>
+        <TextView
+            android:textSize="@dimen/_13sdp"
+            android:textColor="@color/black"
+            android:gravity="center_horizontal"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="974515151"
+            android:layout_weight="0.5"/>
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_10sdp">
+        <TextView
+            android:textSize="@dimen/_13sdp"
+            android:textColor="@color/black"
+            android:gravity="center_horizontal"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Emp ID : "
+            android:layout_weight="0.5"/>
+        <TextView
+            android:textSize="@dimen/_13sdp"
+            android:textColor="@color/black"
+            android:gravity="center_horizontal"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="# 1321312"
+            android:layout_weight="0.5"/>
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_10sdp">
+        <TextView
+            android:textSize="@dimen/_13sdp"
+            android:textColor="@color/black"
+            android:gravity="center_horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Job : "
+            android:layout_weight="0.5"/>
+        <TextView
+            android:textSize="@dimen/_13sdp"
+            android:textColor="@color/black"
+            android:gravity="center_horizontal"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Maintanance "
+            android:layout_weight="0.5"/>
+    </LinearLayout>
+</LinearLayout>

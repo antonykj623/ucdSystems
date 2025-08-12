@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-path
+        android:exported="true"
+        name="files_root"
+        path="Android/data/in.centroid.employeeworkmanagement"/>
+    <external-path
+        name="external_storage_root"
+        path="."/>
+</paths>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="bottom|center_horizontal"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.6">
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="@dimen/_140sdp"
+            android:layout_height="@dimen/_140sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.497"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/ic_launcher"/>
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.4">
+        <EditText
+            android:textSize="@dimen/_13sdp"
+            android:textColor="@android:color/black"
+            android:textColorHint="@android:color/black"
+            android:id="@+id/edtusername"
+            android:background="@drawable/drawable_blacksquarebg"
+            android:padding="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp"
+            android:layout_margin="@dimen/_10sdp"
+            android:hint="User Name"
+            android:ems="10"/>
+        <EditText
+            android:textSize="@dimen/_13sdp"
+            android:textColor="@android:color/black"
+            android:textColorHint="@android:color/black"
+            android:id="@+id/edtpassword"
+            android:background="@drawable/drawable_blacksquarebg"
+            android:padding="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp"
+            android:layout_margin="@dimen/_10sdp"
+            android:hint="Password"
+            android:ems="10"
+            android:inputType="textPassword"/>
+        <Button
+            android:textSize="@dimen/_14sdp"
+            android:textColor="@color/white"
+            android:layout_gravity="center"
+            android:id="@+id/btnlogin"
+            android:background="@color/purple_200"
+            android:layout_width="@dimen/_150sdp"
+            android:layout_height="@dimen/_45sdp"
+            android:layout_margin="@dimen/_10sdp"
+            android:text="Log in"
+            android:textAllCaps="false"/>
+    </LinearLayout>
+</LinearLayout>

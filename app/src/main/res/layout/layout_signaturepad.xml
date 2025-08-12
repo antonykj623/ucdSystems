@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.github.gcacace.signaturepad.views.SignaturePad
+        android:id="@+id/signaturePad"
+        android:background="@drawable/drawable_blacksquarebg"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_100sdp"
+        android:layout_margin="@dimen/_10sdp"
+        app:penColor="@color/black"/>
+    <Button
+        android:textSize="@dimen/_14sdp"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        android:id="@+id/btnsubmit"
+        android:background="@color/purple_200"
+        android:layout_width="@dimen/_150sdp"
+        android:layout_height="@dimen/_45sdp"
+        android:layout_margin="@dimen/_10sdp"
+        android:text="Submit"
+        android:textAllCaps="false"/>
+</LinearLayout>

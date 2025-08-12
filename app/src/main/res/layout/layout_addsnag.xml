@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:background="@drawable/drawable_blacksquarebg"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_50sdp"
+        android:layout_margin="@dimen/_10sdp">
+        <Spinner
+            android:id="@+id/sp_systems"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </LinearLayout>
+    <EditText
+        android:textSize="@dimen/_13sdp"
+        android:textColor="@android:color/black"
+        android:textColorHint="@android:color/black"
+        android:id="@+id/edtusername"
+        android:background="@drawable/drawable_blacksquarebg"
+        android:padding="@dimen/_10sdp"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_100sdp"
+        android:layout_margin="@dimen/_10sdp"
+        android:hint="Enter Description"
+        android:ems="10"/>
+    <TextView
+        android:textSize="@dimen/_14sdp"
+        android:textColor="@color/purple_200"
+        android:layout_gravity="center"
+        android:id="@+id/btnuploadPhoto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_7sdp"
+        android:text="Pick photo"
+        android:textAllCaps="false"/>
+    <ImageView
+        android:id="@+id/imgPhoto"
+        android:background="@drawable/drawable_blacksquarebg"
+        android:padding="@dimen/_10sdp"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_120sdp"
+        android:layout_margin="@dimen/_10sdp"
+        app:srcCompat="@drawable/baseline_add_a_photo_"/>
+    <Button
+        android:textSize="@dimen/_14sdp"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        android:id="@+id/btnAdd"
+        android:background="@color/purple_200"
+        android:layout_width="@dimen/_150sdp"
+        android:layout_height="@dimen/_45sdp"
+        android:layout_margin="@dimen/_10sdp"
+        android:text="Add"
+        android:textAllCaps="false"/>
+    <TextView
+        android:textSize="@dimen/_13sdp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Press back button to exit"/>
+</LinearLayout>
